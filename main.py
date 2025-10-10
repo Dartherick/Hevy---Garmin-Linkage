@@ -21,13 +21,13 @@ response = httpx.get("https://api.hevyapp.com/v1/workouts?page=1&pageSize=5", he
 if response.status_code == 200:
     workouts = response.json()
 
-    #Save_Json(workouts, "workouts.json")
+    Save_Json(workouts["workouts"][0], "workouts.json")
 
     #for workout in workouts.get("items", []):
         #print(workout)
 
-    #print(workouts["workouts"][-1])
-    hevy_to_tcx(workouts["workouts"][-1], "workouts.tcx")
+    print(workouts["workouts"][0])
+    hevy_to_tcx(workouts["workouts"][0], "workouts.tcx")
     print("TCX file created successfully.")
 
 else:

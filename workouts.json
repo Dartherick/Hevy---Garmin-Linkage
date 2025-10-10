@@ -1,1237 +1,215 @@
 {
-    "page": 1,
-    "page_count": 25,
-    "workouts": [
+    "id": "44d49a79-5216-4e0f-88ad-6f287eeb0bf9",
+    "title": "Quick Upper Body Workout - Part A",
+    "routine_id": null,
+    "description": "",
+    "start_time": "2025-10-10T02:22:38+00:00",
+    "end_time": "2025-10-10T03:07:41+00:00",
+    "updated_at": "2025-10-10T03:07:41.494Z",
+    "created_at": "2025-10-10T03:07:41.494Z",
+    "exercises": [
         {
-            "id": "74e05eb3-1dba-478b-b759-9ecc7c467f29",
-            "title": "Quick Legs Workout",
-            "routine_id": "7e3fbcbc-63a2-478b-8e8b-c8870c43ca18",
-            "description": "",
-            "start_time": "2025-10-05T22:11:30+00:00",
-            "end_time": "2025-10-05T23:03:44+00:00",
-            "updated_at": "2025-10-05T23:03:43.892Z",
-            "created_at": "2025-10-05T23:03:43.892Z",
-            "exercises": [
+            "index": 0,
+            "title": "Seated Shoulder Press (Machine)",
+            "notes": "",
+            "exercise_template_id": "9237BAD1",
+            "superset_id": null,
+            "sets": [
                 {
                     "index": 0,
-                    "title": "Seated Leg Curl (Machine)",
-                    "notes": "",
-                    "exercise_template_id": "11A123F3",
-                    "superset_id": null,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "warmup",
-                            "weight_kg": 22.67964547178199,
-                            "reps": 10,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "normal",
-                            "weight_kg": 56.69911367945497,
-                            "reps": 9,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 9.5,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "failure",
-                            "weight_kg": 56.69911367945497,
-                            "reps": 7,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 10,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 3,
-                            "type": "failure",
-                            "weight_kg": 56.69911367945497,
-                            "reps": 6,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 10,
-                            "custom_metric": null
-                        }
-                    ]
+                    "type": "warmup",
+                    "weight_kg": 15.87575183024739,
+                    "reps": 5,
+                    "distance_meters": null,
+                    "duration_seconds": null,
+                    "rpe": null,
+                    "custom_metric": null
                 },
                 {
                     "index": 1,
-                    "title": "Calf Extension (Machine)",
-                    "notes": "",
-                    "exercise_template_id": "47B9DF13",
-                    "superset_id": null,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "normal",
-                            "weight_kg": 102.05840462301894,
-                            "reps": 10,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 9.5,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "normal",
-                            "weight_kg": 102.05840462301894,
-                            "reps": 8,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 9.5,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "failure",
-                            "weight_kg": 102.05840462301894,
-                            "reps": 7,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 10,
-                            "custom_metric": null
-                        }
-                    ]
+                    "type": "normal",
+                    "weight_kg": 36.28743275485118,
+                    "reps": 8,
+                    "distance_meters": null,
+                    "duration_seconds": null,
+                    "rpe": 9.5,
+                    "custom_metric": null
                 },
                 {
                     "index": 2,
-                    "title": "Single Leg Extensions",
-                    "notes": "",
-                    "exercise_template_id": "629AE73D",
-                    "superset_id": null,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "normal",
-                            "weight_kg": 40.82336184920758,
-                            "reps": 7,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 9.5,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "failure",
-                            "weight_kg": 38.55539730202938,
-                            "reps": 8,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 9.5,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "failure",
-                            "weight_kg": 38.55539730202938,
-                            "reps": 7,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 10,
-                            "custom_metric": null
-                        }
-                    ]
+                    "type": "normal",
+                    "weight_kg": 36.28743275485118,
+                    "reps": 6,
+                    "distance_meters": null,
+                    "duration_seconds": null,
+                    "rpe": 9.5,
+                    "custom_metric": null
                 },
                 {
                     "index": 3,
-                    "title": "Hip Adduction (Machine)",
-                    "notes": "",
-                    "exercise_template_id": "8BEBFED6",
-                    "superset_id": 0,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "normal",
-                            "weight_kg": 63.50300732098956,
-                            "reps": 8,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "normal",
-                            "weight_kg": 63.50300732098956,
-                            "reps": 7,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "failure",
-                            "weight_kg": 63.50300732098956,
-                            "reps": 7,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        }
-                    ]
-                },
-                {
-                    "index": 4,
-                    "title": "Hip Thrust (Machine)",
-                    "notes": "",
-                    "exercise_template_id": "68CE0B9B",
-                    "superset_id": null,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "normal",
-                            "weight_kg": 145.14973101940473,
-                            "reps": 8,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 8.5,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "normal",
-                            "weight_kg": 149.68566011376112,
-                            "reps": 7,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 9.5,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "normal",
-                            "weight_kg": 136.07787283069192,
-                            "reps": 8,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 10,
-                            "custom_metric": null
-                        }
-                    ]
+                    "type": "failure",
+                    "weight_kg": 34.01946820767298,
+                    "reps": 7,
+                    "distance_meters": null,
+                    "duration_seconds": null,
+                    "rpe": 10,
+                    "custom_metric": null
                 }
             ]
         },
         {
-            "id": "138b267e-5e03-4b9f-9a8b-4ab003a69dc3",
-            "title": "Upper Body",
-            "routine_id": "b88aaa4f-91c8-4d76-aace-c45108cca9c1",
-            "description": "",
-            "start_time": "2025-10-04T19:35:55+00:00",
-            "end_time": "2025-10-04T20:43:04+00:00",
-            "updated_at": "2025-10-05T18:35:33.077Z",
-            "created_at": "2025-10-04T20:43:03.860Z",
-            "exercises": [
+            "index": 1,
+            "title": "Lateral Raise (Dumbbell)",
+            "notes": "",
+            "exercise_template_id": "422B08F1",
+            "superset_id": null,
+            "sets": [
                 {
                     "index": 0,
-                    "title": "Iso-Lateral Chest Press (Machine)",
-                    "notes": "",
-                    "exercise_template_id": "24706DCD",
-                    "superset_id": null,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "warmup",
-                            "weight_kg": 11.339822735890994,
-                            "reps": 11,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "warmup",
-                            "weight_kg": 20.41168092460379,
-                            "reps": 9,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "normal",
-                            "weight_kg": 34.01946820767298,
-                            "reps": 7,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 9.5,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 3,
-                            "type": "failure",
-                            "weight_kg": 34.01946820767298,
-                            "reps": 5,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 10,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 4,
-                            "type": "failure",
-                            "weight_kg": 29.483539113316585,
-                            "reps": 6,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 10,
-                            "custom_metric": null
-                        }
-                    ]
+                    "type": "normal",
+                    "weight_kg": 9.071858188712795,
+                    "reps": 9,
+                    "distance_meters": null,
+                    "duration_seconds": null,
+                    "rpe": 9.5,
+                    "custom_metric": null
                 },
                 {
                     "index": 1,
-                    "title": "Chest Fly (Machine)",
-                    "notes": "",
-                    "exercise_template_id": "78683336",
-                    "superset_id": null,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "normal",
-                            "weight_kg": 45.35929094356398,
-                            "reps": 9,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 9.5,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "failure",
-                            "weight_kg": 45.35929094356398,
-                            "reps": 7,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 10,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "failure",
-                            "weight_kg": 40.82336184920758,
-                            "reps": 7,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 10,
-                            "custom_metric": null
-                        }
-                    ]
+                    "type": "failure",
+                    "weight_kg": 9.071858188712795,
+                    "reps": 6,
+                    "distance_meters": null,
+                    "duration_seconds": null,
+                    "rpe": 10,
+                    "custom_metric": null
                 },
                 {
                     "index": 2,
-                    "title": "Triceps Pushdown",
-                    "notes": "",
-                    "exercise_template_id": "93A552C6",
-                    "superset_id": null,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "normal",
-                            "weight_kg": 27.215574566138386,
-                            "reps": 9,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 9.5,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "normal",
-                            "weight_kg": 27.215574566138386,
-                            "reps": 8,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 9.5,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "failure",
-                            "weight_kg": 27.215574566138386,
-                            "reps": 6,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 10,
-                            "custom_metric": null
-                        }
-                    ]
-                },
-                {
-                    "index": 3,
-                    "title": "Overhead Tricep Extension Cable",
-                    "notes": "",
-                    "exercise_template_id": "0bf156a6-8f56-4de3-a621-76f7426891df",
-                    "superset_id": null,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "normal",
-                            "weight_kg": 22.67964547178199,
-                            "reps": 9,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 9,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "normal",
-                            "weight_kg": 22.67964547178199,
-                            "reps": 8,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 9.5,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "failure",
-                            "weight_kg": 22.67964547178199,
-                            "reps": 7,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 10,
-                            "custom_metric": null
-                        }
-                    ]
-                },
-                {
-                    "index": 4,
-                    "title": "Back Extension (Machine)",
-                    "notes": "",
-                    "exercise_template_id": "A05C064D",
-                    "superset_id": null,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "normal",
-                            "weight_kg": 47.62725549074217,
-                            "reps": 11,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 8.5,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "normal",
-                            "weight_kg": 49.895220037920375,
-                            "reps": 9,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 9,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "failure",
-                            "weight_kg": 49.895220037920375,
-                            "reps": 8,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 10,
-                            "custom_metric": null
-                        }
-                    ]
-                },
-                {
-                    "index": 5,
-                    "title": "Lat Pulldown (Cable)",
-                    "notes": "",
-                    "exercise_template_id": "6A6C31A5",
-                    "superset_id": null,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "normal",
-                            "weight_kg": 54.43114913227677,
-                            "reps": 8,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 9.5,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "failure",
-                            "weight_kg": 54.43114913227677,
-                            "reps": 7,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 10,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "failure",
-                            "weight_kg": 54.43114913227677,
-                            "reps": 6,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 10,
-                            "custom_metric": null
-                        }
-                    ]
+                    "type": "failure",
+                    "weight_kg": 6.8038936415345965,
+                    "reps": 8,
+                    "distance_meters": null,
+                    "duration_seconds": null,
+                    "rpe": 10,
+                    "custom_metric": null
                 }
             ]
         },
         {
-            "id": "c3bc5235-9e1e-4671-9690-14420e560e78",
-            "title": "Upper Body",
-            "routine_id": "02fd188b-27f5-42c5-9d8c-86d375c21951",
-            "description": "",
-            "start_time": "2025-10-03T01:29:10+00:00",
-            "end_time": "2025-10-03T02:36:35+00:00",
-            "updated_at": "2025-10-03T02:36:35.480Z",
-            "created_at": "2025-10-03T02:36:35.480Z",
-            "exercises": [
+            "index": 2,
+            "title": "Crunch (Machine)",
+            "notes": "",
+            "exercise_template_id": "EB43ADD4",
+            "superset_id": null,
+            "sets": [
                 {
                     "index": 0,
-                    "title": "Bicep Curl (Barbell)",
-                    "notes": "",
-                    "exercise_template_id": "A5AC6449",
-                    "superset_id": null,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "warmup",
-                            "weight_kg": 13.607787283069193,
-                            "reps": 10,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "warmup",
-                            "weight_kg": 27.215574566138386,
-                            "reps": 5,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "failure",
-                            "weight_kg": 36.28743275485118,
-                            "reps": 5,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 10,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 3,
-                            "type": "normal",
-                            "weight_kg": 31.75150366049478,
-                            "reps": 8,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 9.5,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 4,
-                            "type": "normal",
-                            "weight_kg": 31.75150366049478,
-                            "reps": 7,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 10,
-                            "custom_metric": null
-                        }
-                    ]
+                    "type": "normal",
+                    "weight_kg": 36.28743275485118,
+                    "reps": 8,
+                    "distance_meters": null,
+                    "duration_seconds": null,
+                    "rpe": 9,
+                    "custom_metric": null
                 },
                 {
                     "index": 1,
-                    "title": "Seated Shoulder Press (Machine)",
-                    "notes": "",
-                    "exercise_template_id": "9237BAD1",
-                    "superset_id": null,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "warmup",
-                            "weight_kg": 13.607787283069193,
-                            "reps": 5,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "normal",
-                            "weight_kg": 36.28743275485118,
-                            "reps": 9,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 9.5,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "normal",
-                            "weight_kg": 36.28743275485118,
-                            "reps": 7,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 9.5,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 3,
-                            "type": "failure",
-                            "weight_kg": 34.01946820767298,
-                            "reps": 7,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 10,
-                            "custom_metric": null
-                        }
-                    ]
+                    "type": "normal",
+                    "weight_kg": 36.28743275485118,
+                    "reps": 7,
+                    "distance_meters": null,
+                    "duration_seconds": null,
+                    "rpe": 9.5,
+                    "custom_metric": null
                 },
                 {
                     "index": 2,
-                    "title": "Lateral Raise (Dumbbell)",
-                    "notes": "",
-                    "exercise_template_id": "422B08F1",
-                    "superset_id": null,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "normal",
-                            "weight_kg": 9.071858188712795,
-                            "reps": 8,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 10,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "failure",
-                            "weight_kg": 9.071858188712795,
-                            "reps": 6,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 10,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "normal",
-                            "weight_kg": 6.8038936415345965,
-                            "reps": 8,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 9.5,
-                            "custom_metric": null
-                        }
-                    ]
-                },
-                {
-                    "index": 3,
-                    "title": "Crunch (Machine)",
-                    "notes": "",
-                    "exercise_template_id": "EB43ADD4",
-                    "superset_id": null,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "normal",
-                            "weight_kg": 34.01946820767298,
-                            "reps": 8,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 9,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "normal",
-                            "weight_kg": 36.28743275485118,
-                            "reps": 7,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 10,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "failure",
-                            "weight_kg": 29.483539113316585,
-                            "reps": 8,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 10,
-                            "custom_metric": null
-                        }
-                    ]
-                },
-                {
-                    "index": 4,
-                    "title": "Knee Raise Parallel Bars",
-                    "notes": "",
-                    "exercise_template_id": "98237BA2",
-                    "superset_id": null,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "normal",
-                            "weight_kg": null,
-                            "reps": 10,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 9.5,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "normal",
-                            "weight_kg": null,
-                            "reps": 8,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 9.5,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "normal",
-                            "weight_kg": null,
-                            "reps": 9,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 10,
-                            "custom_metric": null
-                        }
-                    ]
-                },
-                {
-                    "index": 5,
-                    "title": "Hammer Curl (Dumbbell)",
-                    "notes": "",
-                    "exercise_template_id": "7E3BC8B6",
-                    "superset_id": null,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "normal",
-                            "weight_kg": 13.607787283069193,
-                            "reps": 7,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 9,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "failure",
-                            "weight_kg": 13.607787283069193,
-                            "reps": 6,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 10,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "failure",
-                            "weight_kg": 11.339822735890994,
-                            "reps": 9,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": 10,
-                            "custom_metric": null
-                        }
-                    ]
+                    "type": "failure",
+                    "weight_kg": 29.483539113316585,
+                    "reps": 8,
+                    "distance_meters": null,
+                    "duration_seconds": null,
+                    "rpe": 10,
+                    "custom_metric": null
                 }
             ]
         },
         {
-            "id": "e9473946-c037-431d-a507-c6bdb198dd34",
-            "title": "Quick Leg/Core workout",
-            "routine_id": null,
-            "description": "",
-            "start_time": "2025-09-28T16:00:00+00:00",
-            "end_time": "2025-09-28T16:41:55+00:00",
-            "updated_at": "2025-10-01T11:52:43.394Z",
-            "created_at": "2025-10-01T01:19:55.500Z",
-            "exercises": [
+            "index": 3,
+            "title": "Vertical Crunch Machine",
+            "notes": "",
+            "exercise_template_id": "e452c5eb-0d2d-4c25-8fea-225b190865a2",
+            "superset_id": null,
+            "sets": [
                 {
                     "index": 0,
-                    "title": "Hip Thrust (Machine)",
-                    "notes": "",
-                    "exercise_template_id": "68CE0B9B",
-                    "superset_id": null,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "normal",
-                            "weight_kg": 145.14973101940473,
-                            "reps": 6,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "normal",
-                            "weight_kg": 145.14973101940473,
-                            "reps": 8,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "normal",
-                            "weight_kg": 136.07787283069192,
-                            "reps": 8,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        }
-                    ]
+                    "type": "normal",
+                    "weight_kg": 31.75150366049478,
+                    "reps": 9,
+                    "distance_meters": null,
+                    "duration_seconds": null,
+                    "rpe": 9.5,
+                    "custom_metric": null
                 },
                 {
                     "index": 1,
-                    "title": "Single Leg Extensions",
-                    "notes": "",
-                    "exercise_template_id": "629AE73D",
-                    "superset_id": null,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "normal",
-                            "weight_kg": 38.55539730202938,
-                            "reps": 9,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "failure",
-                            "weight_kg": 40.82336184920758,
-                            "reps": 6,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "failure",
-                            "weight_kg": 40.82336184920758,
-                            "reps": 5,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 3,
-                            "type": "dropset",
-                            "weight_kg": 36.28743275485118,
-                            "reps": 4,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        }
-                    ]
+                    "type": "normal",
+                    "weight_kg": 31.75150366049478,
+                    "reps": 7,
+                    "distance_meters": null,
+                    "duration_seconds": null,
+                    "rpe": 9.5,
+                    "custom_metric": null
                 },
                 {
                     "index": 2,
-                    "title": "Seated Leg Curl (Machine)",
-                    "notes": "",
-                    "exercise_template_id": "11A123F3",
-                    "superset_id": null,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "normal",
-                            "weight_kg": 56.69911367945497,
-                            "reps": 9,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "normal",
-                            "weight_kg": 56.69911367945497,
-                            "reps": 8,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "failure",
-                            "weight_kg": 56.69911367945497,
-                            "reps": 6,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 3,
-                            "type": "dropset",
-                            "weight_kg": 52.16318458509857,
-                            "reps": 4,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        }
-                    ]
-                },
-                {
-                    "index": 3,
-                    "title": "Crunch (Machine)",
-                    "notes": "",
-                    "exercise_template_id": "EB43ADD4",
-                    "superset_id": null,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "normal",
-                            "weight_kg": 34.01946820767298,
-                            "reps": 8,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "normal",
-                            "weight_kg": 34.01946820767298,
-                            "reps": 7,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "failure",
-                            "weight_kg": 31.75150366049478,
-                            "reps": 8,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        }
-                    ]
-                },
-                {
-                    "index": 4,
-                    "title": "Knee Raise Parallel Bars",
-                    "notes": "",
-                    "exercise_template_id": "98237BA2",
-                    "superset_id": null,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "normal",
-                            "weight_kg": null,
-                            "reps": 8,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "normal",
-                            "weight_kg": null,
-                            "reps": 7,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "normal",
-                            "weight_kg": null,
-                            "reps": 10,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        }
-                    ]
+                    "type": "failure",
+                    "weight_kg": 31.75150366049478,
+                    "reps": 8,
+                    "distance_meters": null,
+                    "duration_seconds": null,
+                    "rpe": 10,
+                    "custom_metric": null
                 }
             ]
         },
         {
-            "id": "5fddc3c9-1001-4369-bcc4-b100be17c70f",
-            "title": "Legs",
-            "routine_id": "7e3fbcbc-63a2-478b-8e8b-c8870c43ca18",
-            "description": "",
-            "start_time": "2025-10-01T00:06:48+00:00",
-            "end_time": "2025-10-01T01:17:14+00:00",
-            "updated_at": "2025-10-01T11:52:44.945Z",
-            "created_at": "2025-10-01T01:17:13.996Z",
-            "exercises": [
+            "index": 4,
+            "title": "Seated Palms Up Wrist Curl",
+            "notes": "",
+            "exercise_template_id": "1006DF48",
+            "superset_id": null,
+            "sets": [
                 {
                     "index": 0,
-                    "title": "Seated Leg Curl (Machine)",
-                    "notes": "",
-                    "exercise_template_id": "11A123F3",
-                    "superset_id": null,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "warmup",
-                            "weight_kg": 22.67964547178199,
-                            "reps": 10,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "normal",
-                            "weight_kg": 56.69911367945497,
-                            "reps": 9,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "failure",
-                            "weight_kg": 56.69911367945497,
-                            "reps": 8,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 3,
-                            "type": "failure",
-                            "weight_kg": 56.69911367945497,
-                            "reps": 6,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 4,
-                            "type": "dropset",
-                            "weight_kg": 52.16318458509857,
-                            "reps": 4,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        }
-                    ]
+                    "type": "failure",
+                    "weight_kg": 15.87575183024739,
+                    "reps": 10,
+                    "distance_meters": null,
+                    "duration_seconds": null,
+                    "rpe": 10,
+                    "custom_metric": null
                 },
                 {
                     "index": 1,
-                    "title": "Squat (Smith Machine)",
-                    "notes": "",
-                    "exercise_template_id": "DDCC3821",
-                    "superset_id": null,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "normal",
-                            "weight_kg": 68.03893641534596,
-                            "reps": 7,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "normal",
-                            "weight_kg": 68.03893641534596,
-                            "reps": 6,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "failure",
-                            "weight_kg": 58.96707822663317,
-                            "reps": 7,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        }
-                    ]
+                    "type": "normal",
+                    "weight_kg": 15.87575183024739,
+                    "reps": 9,
+                    "distance_meters": null,
+                    "duration_seconds": null,
+                    "rpe": 9,
+                    "custom_metric": null
                 },
                 {
                     "index": 2,
-                    "title": "Calf Extension (Machine)",
-                    "notes": "",
-                    "exercise_template_id": "47B9DF13",
-                    "superset_id": null,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "normal",
-                            "weight_kg": 102.05840462301894,
-                            "reps": 8,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "normal",
-                            "weight_kg": 102.05840462301894,
-                            "reps": 7,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "failure",
-                            "weight_kg": 102.05840462301894,
-                            "reps": 8,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        }
-                    ]
-                },
-                {
-                    "index": 3,
-                    "title": "Single Leg Extensions",
-                    "notes": "",
-                    "exercise_template_id": "629AE73D",
-                    "superset_id": null,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "normal",
-                            "weight_kg": 38.55539730202938,
-                            "reps": 9,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "failure",
-                            "weight_kg": 40.82336184920758,
-                            "reps": 6,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "failure",
-                            "weight_kg": 40.82336184920758,
-                            "reps": 5,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 3,
-                            "type": "dropset",
-                            "weight_kg": 36.28743275485118,
-                            "reps": 4,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        }
-                    ]
-                },
-                {
-                    "index": 4,
-                    "title": "Hip Adduction (Machine)",
-                    "notes": "",
-                    "exercise_template_id": "8BEBFED6",
-                    "superset_id": 0,
-                    "sets": [
-                        {
-                            "index": 0,
-                            "type": "normal",
-                            "weight_kg": 63.50300732098956,
-                            "reps": 8,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 1,
-                            "type": "normal",
-                            "weight_kg": 63.50300732098956,
-                            "reps": 7,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 2,
-                            "type": "failure",
-                            "weight_kg": 63.50300732098956,
-                            "reps": 7,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        },
-                        {
-                            "index": 3,
-                            "type": "dropset",
-                            "weight_kg": 58.96707822663317,
-                            "reps": 3,
-                            "distance_meters": null,
-                            "duration_seconds": null,
-                            "rpe": null,
-                            "custom_metric": null
-                        }
-                    ]
+                    "type": "failure",
+                    "weight_kg": 15.87575183024739,
+                    "reps": 8,
+                    "distance_meters": null,
+                    "duration_seconds": null,
+                    "rpe": 10,
+                    "custom_metric": null
                 }
             ]
         }

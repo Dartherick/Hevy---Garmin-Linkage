@@ -2,43 +2,40 @@
 <TrainingCenterDatabase xmlns="http://www.garmin.com/xmlschemas/TrainingCenterDatabase/v2">
   <Activities>
     <Activity Sport="Other">
-      <Id>2025-10-01T00:06:48+00:00</Id>
-      <Lap StartTime="2025-10-01T00:06:48+00:00">
-        <TotalTimeSeconds>4226.0</TotalTimeSeconds>
+      <Id>2025-10-10T02:22:38+00:00</Id>
+      <Lap StartTime="2025-10-10T02:22:38+00:00">
+        <TotalTimeSeconds>2703.0</TotalTimeSeconds>
         <DistanceMeters>0</DistanceMeters>
         <Calories>0</Calories>
         <Intensity>Active</Intensity>
         <TriggerMethod>Manual</TriggerMethod>
-        <Notes>Workout: Legs
+        <Notes>Workout: Quick Upper Body Workout - Part A
 
-Seated Leg Curl (Machine):
-  - warmup | 22.67964547178199 kg x 10 reps
-  - normal | 56.69911367945497 kg x 9 reps
-  - failure | 56.69911367945497 kg x 8 reps
-  - failure | 56.69911367945497 kg x 6 reps
-  - dropset | 52.16318458509857 kg x 4 reps
+Seated Shoulder Press (Machine):
+  - warmup | 15.87575183024739 kg x 5 reps
+  - normal | 36.28743275485118 kg x 8 reps
+  - normal | 36.28743275485118 kg x 6 reps
+  - failure | 34.01946820767298 kg x 7 reps
 
-Squat (Smith Machine):
-  - normal | 68.03893641534596 kg x 7 reps
-  - normal | 68.03893641534596 kg x 6 reps
-  - failure | 58.96707822663317 kg x 7 reps
+Lateral Raise (Dumbbell):
+  - normal | 9.071858188712795 kg x 9 reps
+  - failure | 9.071858188712795 kg x 6 reps
+  - failure | 6.8038936415345965 kg x 8 reps
 
-Calf Extension (Machine):
-  - normal | 102.05840462301894 kg x 8 reps
-  - normal | 102.05840462301894 kg x 7 reps
-  - failure | 102.05840462301894 kg x 8 reps
+Crunch (Machine):
+  - normal | 36.28743275485118 kg x 8 reps
+  - normal | 36.28743275485118 kg x 7 reps
+  - failure | 29.483539113316585 kg x 8 reps
 
-Single Leg Extensions:
-  - normal | 38.55539730202938 kg x 9 reps
-  - failure | 40.82336184920758 kg x 6 reps
-  - failure | 40.82336184920758 kg x 5 reps
-  - dropset | 36.28743275485118 kg x 4 reps
+Vertical Crunch Machine:
+  - normal | 31.75150366049478 kg x 9 reps
+  - normal | 31.75150366049478 kg x 7 reps
+  - failure | 31.75150366049478 kg x 8 reps
 
-Hip Adduction (Machine):
-  - normal | 63.50300732098956 kg x 8 reps
-  - normal | 63.50300732098956 kg x 7 reps
-  - failure | 63.50300732098956 kg x 7 reps
-  - dropset | 58.96707822663317 kg x 3 reps
+Seated Palms Up Wrist Curl:
+  - failure | 15.87575183024739 kg x 10 reps
+  - normal | 15.87575183024739 kg x 9 reps
+  - failure | 15.87575183024739 kg x 8 reps
 </Notes>
       </Lap>
     </Activity>
