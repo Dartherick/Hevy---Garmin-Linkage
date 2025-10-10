@@ -12,7 +12,13 @@ def hevy_to_tcx(workout, output_tcx_path):
     tcx = Element('TrainingCenterDatabase', xmlns="http://www.garmin.com/xmlschemas/TrainingCenterDatabase/v2")
     activities = SubElement(tcx, 'Activities')
 
-    activity = SubElement(activities, 'Activity', Sport="Other")
+    # Set Sport based on type (default to StrengthTraining if unknown)
+    sport_type = "StrengthTraining"  # You can adjust this if you know the workout type
+    activity = SubElement(activities, 'Activity', Sport=sport_type)
+    
+    # Add workout name so Garmin displays it
+    SubElement(activity, 'Name').text = workout['title']
+
     dt = datetime.fromisoformat(workout['start_time'].replace('Z', '+00:00'))
     SubElement(activity, 'Id').text = dt.isoformat()
 
